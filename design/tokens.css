@@ -1,0 +1,84 @@
+/*
+ * Pipeline by Xperienz — design tokens (PRD section 14)
+ * Values marked "xperie.nz" were read from the live xperie.nz stylesheet on 24 Nov 2026.
+ * Dark theme only in v1.
+ */
+
+:root {
+  /* Surfaces */
+  --bg: #0E0E11;            /* page background (xperie.nz) */
+  --surface-1: #141418;     /* cards, panels, top bar (xperie.nz) */
+  --surface-2: #1C1C21;     /* inputs, popovers, raised rows */
+  --surface-3: #25252B;     /* hover, selected rows, active segmented tab */
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.40); /* outline pill buttons (xperie.nz) */
+
+  /* Text */
+  --text-strong: #FFFFFF;   /* headings */
+  --text: #E5E1E6;          /* body (xperie.nz) */
+  --text-2: #A8A4AB;        /* secondary (xperie.nz) */
+  --text-3: #8A8590;        /* meta, placeholders (passes AA) */
+  --text-disabled: #6E6A72; /* disabled only, fails AA for body text */
+  --taupe: #B0A5A0;         /* display numerals, blocked state (xperie.nz) */
+
+  /* Brand accent */
+  --accent: #E26F26;        /* primary buttons, progress line, eyebrows (xperie.nz) */
+  --accent-hover: #F08A4B;
+  --accent-soft: rgba(226, 111, 38, 0.14);
+  --on-accent: #0E0E11;     /* text on orange: 6.0:1. White on orange is only 3.2:1 */
+
+  /* Who the work is waiting on */
+  --client: #8FA8FF;        /* anything waiting on the client */
+  --client-soft: rgba(143, 168, 255, 0.14);
+
+  /* Status */
+  --success: #4CC38A;  --success-soft: rgba(76, 195, 138, 0.14);
+  --warning: #F2B84B;  --warning-soft: rgba(242, 184, 75, 0.14);
+  --danger:  #F2555A;  --danger-soft:  rgba(242, 85, 90, 0.14);
+
+  /* Light surfaces for emails and PDFs only */
+  --light-surface: #F2F2F2;
+  --ink-on-light: #313034;
+
+  /* Signature glow, used once on Projects and sign-in */
+  --hero-glow: radial-gradient(60% 140% at 50% 0%, rgba(226, 111, 38, 0.13), rgba(14, 14, 17, 0) 70%);
+
+  /* Type */
+  --font-display: "Outfit", sans-serif;   /* KPI numerals, buttons, tabs, nav */
+  --font-heading: "Poppins", sans-serif;  /* page, section and card titles, eyebrows */
+  --font-body: "DM Sans", sans-serif;     /* body, tables, meta; tabular-nums for numbers */
+
+  /* Radius */
+  --radius-pill: 9999px;  /* buttons, chips, segmented tabs */
+  --radius-card: 16px;
+  --radius-input: 12px;
+  --radius-thumb: 8px;
+
+  /* Spacing scale (4 px base) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
+
+  /* Elevation: popovers only */
+  --shadow-popover: 0 12px 32px rgba(0, 0, 0, 0.5);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration: 180ms;
+}
+
+/* Type scale (PRD 14.2) */
+.t-display  { font: 600 32px/36px var(--font-display); letter-spacing: -0.03em; }
+.t-page     { font: 600 28px/34px var(--font-heading); letter-spacing: -0.03em; color: var(--text-strong); }
+.t-section  { font: 600 20px/28px var(--font-heading); letter-spacing: -0.02em; color: var(--text-strong); }
+.t-card     { font: 500 16px/24px var(--font-heading); letter-spacing: -0.01em; color: var(--text-strong); }
+.t-eyebrow  { font: 600 11.5px/16px var(--font-heading); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.t-ui       { font: 500 14px/20px var(--font-display); }
+.t-body     { font: 400 14px/22px var(--font-body); }
+.t-meta     { font: 400 12px/16px var(--font-body); color: var(--text-3); }
+.t-num      { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.local/
+.env
+.env.local
+config/studio-team.json
+*.tsbuildinfo
+*.log
+.DS_Store

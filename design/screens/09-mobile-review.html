@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kestrel mobile review · Pipeline</title><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="../tokens.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--font-body)}main{max-width:440px;margin:auto;padding:16px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--border);padding:8px 0 14px}small,.sub{color:var(--text-2)}h1,h2{font-family:var(--font-heading);line-height:1.25;color:var(--text-strong)}h1{font-size:24px;margin:10px 0}h2{font-size:17px}.card{padding:16px;background:var(--surface-1);border:1px solid var(--border);border-radius:16px;margin:14px 0}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}button,a{font:500 14px var(--font-display)}button{background:var(--surface-2);color:var(--text);border:1px solid var(--border-strong);border-radius:999px;min-height:44px;padding:8px 14px;cursor:pointer}.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}a{color:var(--client)}button:focus-visible,a:focus-visible,textarea:focus-visible,video:focus-visible{outline:3px solid var(--client);outline-offset:2px}video{display:block;width:100%;aspect-ratio:16/9;background:#000}textarea{display:block;padding:10px;width:100%;color:var(--text);background:var(--surface-2);border:1px solid var(--border-strong);border-radius:8px;font:inherit}li{margin:9px 0}ol{padding-left:22px}[hidden]{display:none!important}.stage{position:relative}.overlay{position:absolute;inset:0;background:transparent;border:2px solid var(--client);border-radius:0;width:100%;height:100%;cursor:crosshair}.marker{position:absolute;color:var(--on-accent);background:var(--client);width:20px;height:20px;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;text-align:center;font:600 14px/20px var(--font-body)}.alert{color:var(--warning)}.note{font-size:12px}output{font-variant-numeric:tabular-nums}
+</style></head>
+<body><main><header><strong>XPERIENZ / Pipeline</strong><small>Offline demo</small></header>
+<section id="entry" class="card"><small>Kestrel Audio</small><h1>Review the earbuds film</h1><p>Your WhatsApp link opens Look-dev V2. Sign in with your invited email to review it.</p><button class="primary" id="request">Request demo sign-in email</button></section>
+<section id="email" class="card" hidden><small>Demo email · riya@example.test</small><h1>Continue to Look-dev V2</h1><p>This local simulation returns you to the version you opened.</p><button class="primary" id="signin">Open demo email link</button></section>
+<section id="review" hidden><p class="sub">Kestrel Audio · Client Owner</p><h1>Look-dev and materials</h1><p>Wireless earbuds 15 s film · V2</p>
+<div class="stage"><video id="clip" controls playsinline preload="auto" aria-label="Synthetic 25 frames per second review clip"><source src="media/frame-reference.mp4" type="video/mp4"></video><button class="overlay" hidden id="surface" aria-label="Tap to place the pin, or press Enter to pin the centre"></button><span class="marker" hidden id="marker">+</span></div>
+<div class="card"><div class="row"><button id="prev" aria-label="Previous frame">−1 frame</button><button id="next" aria-label="Next frame">+1 frame</button><output id="position">Frame 0</output><button id="pin">Pin a point on this frame</button></div>
+<p><label for="body">Comment on this frame</label><textarea rows="2" id="body" placeholder="Describe the change"></textarea></p>
+<button id="draft">Save private draft</button></div>
+<div class="card"><h2>Team drafts</h2><p class="sub">Visible to your invited client team.</p><ol id="list"></ol><p class="alert" id="flag">Dev and Anika flagged conflicting LED feedback.</p><button id="resolve">Keep cool white and remove the warmer LED request</button></div>
+<div class="card"><p id="usage">1 of 3 included rounds used</p><div class="row"><button id="submit" class="primary">Submit changes</button><button id="approve">Approve version</button></div><p id="status" aria-live="polite"></p></div></section>
+<section class="card" id="done" hidden><h1 id="result"></h1><p id="summary"></p><a href="06-client-mobile.html">Return to project</a></section>
+<p class="note sub">Synthetic media and local demo identity. Reload to reset. Production sign-in, delivery and permissions require the acceptance tests.</p></main>
+<script>
+const el=id=>document.getElementById(id);
+function show(id){for(const name of ['entry','email','review','done'])el(name).hidden=name!==id}
+const clip=el('clip'), fps=25;
+let comments=[{who:'Riya',frame:112,body:'Match the matte finish.'},{who:'Dev',frame:178,body:'Enlarge the logo.'},{who:'Dev',frame:295,body:'Make the LED warmer.',conflict:true},{who:'Anika',frame:295,body:'Keep the LED cool white.'}];
+let frame=0, pin=null;
+function resetPin(){pin=null;el('marker').hidden=true;el('surface').hidden=true}
+el('pin').onclick=()=>{clip.pause();el('surface').hidden=false;el('surface').focus()};
+el('surface').onclick=e=>{const rect=el('surface').getBoundingClientRect();const bounded=x=>Math.max(0,Math.min(100,Math.round(x*100)));pin=e.detail===0?{x:50,y:50,frame}:{x:bounded((e.clientX-rect.left)/rect.width),y:bounded((e.clientY-rect.top)/rect.height),frame};el('surface').hidden=true;el('marker').hidden=false;el('marker').style.left=pin.x+'%';el('marker').style.top=pin.y+'%';el('body').focus()};
+function update(){frame=Math.min(374,Math.floor(clip.currentTime*fps+0.0001));if(pin && pin.frame!==frame)resetPin();el('position').textContent='Frame '+frame}
+function render(){el('list').replaceChildren();for(const item of comments){const li=document.createElement('li');li.textContent=item.who+' · frame '+item.frame+(item.pin?' · pin '+item.pin.x+'%, '+item.pin.y+'%':'')+' · '+item.body;el('list').append(li)}}
+el('request').onclick=()=>show('email');el('signin').onclick=()=>show('review');
+function step(delta){clip.pause();const target=Math.max(0,Math.min(374,frame+delta));clip.currentTime=(target+0.1)/fps;frame=target;if(pin && pin.frame!==frame)resetPin();el('position').textContent='Frame '+frame}
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);clip.ontimeupdate=update;clip.onseeked=update;
+el('body').onfocus=()=>clip.pause();
+el('draft').onclick=()=>{const txt=el('body').value.trim();if(!txt){el('status').textContent='Enter your feedback first.';el('body').focus();return}comments.push({who:'Riya',frame,body:txt,pin});resetPin();el('body').value='';el('status').textContent='Private draft saved.';render()};
+el('resolve').onclick=()=>{comments=comments.filter(x=>!x.conflict);el('resolve').hidden=true;el('flag').hidden=true;render()};
+function finish(changes){if(changes&&comments.some(x=>x.conflict)){el('status').textContent='Resolve or remove the flagged conflict before submitting.';return}if(!window.confirm(changes?'Submit these drafts as one counted round?':'Approve this version and archive its unsubmitted drafts?'))return;clip.pause();el('result').textContent=changes?'Round 2 submitted':'Version approved';el('summary').textContent=changes?comments.length+' comments sent. 2 of 3 included rounds used.':'No round charged. 1 of 3 included rounds used.';show('done')}
+el('submit').onclick=()=>finish(true);el('approve').onclick=()=>finish(false);render();show(location.hash==='#signed-in'?'review':'entry');
+</script></body></html>

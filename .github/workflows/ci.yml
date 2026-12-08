@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres_ci_password
+          POSTGRES_DB: pipeline
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - name: Handoff checker
+        run: python3 tools/check_handoff.py
+      - name: Install dependencies
+        run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Migrate & Seed
+        env:
+          DATABASE_ADMIN_URL: postgresql://postgres:postgres_ci_password@127.0.0.1:5433/pipeline
+          DATABASE_URL: postgresql://pipeline_app:pipeline_app_dev@127.0.0.1:5433/pipeline
+          CLOCK_FIXED_ISO: "2026-11-24T10:18:00+05:30"
+        run: |
+          npm run db:migrate
+          npm run db:seed
+      - name: Run automated test suite (Auth, RLS, Media)
+        env:
+          DATABASE_ADMIN_URL: postgresql://postgres:postgres_ci_password@127.0.0.1:5433/pipeline
+          DATABASE_URL: postgresql://pipeline_app:pipeline_app_dev@127.0.0.1:5433/pipeline
+          CLOCK_FIXED_ISO: "2026-11-24T10:18:00+05:30"
+          SESSION_SECRET: ci-session-secret-32chars-minimum-value
+          LOCAL_STORAGE_DIR: .local/ci-storage
+        run: npm test
+      - name: Production build
+        run: npm run build

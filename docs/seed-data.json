@@ -1,0 +1,2684 @@
+{
+  "_about": "Synthetic records as of 2026-11-24 10:18 Asia/Kolkata. Use reserved example.test addresses. All *_minor values are integers. Unqualified project fields for health, rounds and waits are expected projections for display/reference; derive them from the domain model, never accept them as writes.",
+  "studio": {
+    "name": "Xperienz",
+    "timezone": "Asia/Kolkata",
+    "working_days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+    ],
+    "holidays": [],
+    "key": "xperienz",
+    "calendar_version": "cal-1",
+    "hours_local": [
+      "09:00",
+      "17:00"
+    ],
+    "working_minutes_per_day": 480,
+    "as_of": "2026-11-24T10:18:00+05:30"
+  },
+  "studio_users": [
+    {
+      "key": "siddharth",
+      "name": "Siddharth Jain",
+      "roles": [
+        "admin",
+        "sales"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "siddharth@example.test"
+    },
+    {
+      "key": "meera",
+      "name": "Meera Pillai",
+      "roles": [
+        "sales"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "meera@example.test"
+    },
+    {
+      "key": "arjun",
+      "name": "Arjun Khanna",
+      "roles": [
+        "design_head"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "arjun@example.test"
+    },
+    {
+      "key": "kavya",
+      "name": "Kavya Menon",
+      "roles": [
+        "artist"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "kavya@example.test"
+    },
+    {
+      "key": "rohan",
+      "name": "Rohan Das",
+      "roles": [
+        "artist"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "rohan@example.test"
+    },
+    {
+      "key": "ishaan",
+      "name": "Ishaan Shah",
+      "roles": [
+        "artist"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "ishaan@example.test"
+    },
+    {
+      "key": "sara",
+      "name": "Sara Thomas",
+      "roles": [
+        "artist"
+      ],
+      "sign_in": "google",
+      "status": "active",
+      "email": "sara@example.test"
+    },
+    {
+      "key": "aman",
+      "name": "Aman Gill",
+      "roles": [
+        "artist"
+      ],
+      "sign_in": "email_link",
+      "is_freelance": true,
+      "access_ends_on": "2026-12-15",
+      "status": "active",
+      "email": "aman@example.test"
+    },
+    {
+      "key": "tara",
+      "name": "Tara Bose",
+      "roles": [
+        "artist"
+      ],
+      "sign_in": "email_link",
+      "is_freelance": true,
+      "status": "invited",
+      "access_ends_on": "2026-12-31",
+      "invite_expires_at": "2026-11-29",
+      "email": "tara@example.test"
+    }
+  ],
+  "capability_settings": [
+    {
+      "role": "design_head",
+      "capability": "prospects.view_without_amounts",
+      "enabled": true
+    },
+    {
+      "role": "artist",
+      "capability": "finals.download",
+      "enabled": true
+    }
+  ],
+  "client_companies": [
+    {
+      "key": "lumen",
+      "name": "Lumen Kitchens",
+      "currency": "INR",
+      "advance_required": true,
+      "finals_locked_until_paid": true,
+      "users": [
+        {
+          "key": "priya",
+          "name": "Priya Lal",
+          "role": "client_owner",
+          "email": "priya@example.test"
+        }
+      ],
+      "billing_contact_email": "lumen-billing@example.test"
+    },
+    {
+      "key": "kestrel",
+      "name": "Kestrel Audio",
+      "currency": "INR",
+      "advance_required": true,
+      "finals_locked_until_paid": true,
+      "users": [
+        {
+          "key": "riya",
+          "name": "Riya Kapoor",
+          "role": "client_owner",
+          "email": "riya@example.test"
+        },
+        {
+          "key": "dev",
+          "name": "Dev Malhotra",
+          "role": "client_reviewer",
+          "email": "dev@example.test"
+        },
+        {
+          "key": "anika",
+          "name": "Anika Rao",
+          "role": "client_reviewer",
+          "email": "anika@example.test"
+        }
+      ],
+      "billing_contact_email": "kestrel-billing@example.test"
+    },
+    {
+      "key": "sora",
+      "name": "Sora Home",
+      "currency": "INR",
+      "advance_required": false,
+      "finals_locked_until_paid": false,
+      "users": [
+        {
+          "key": "neel",
+          "name": "Neel Varma",
+          "role": "client_owner",
+          "email": "neel@example.test"
+        }
+      ],
+      "billing_contact_email": "sora-billing@example.test"
+    },
+    {
+      "key": "arcus",
+      "name": "Arcus Peripherals",
+      "currency": "USD",
+      "advance_required": true,
+      "finals_locked_until_paid": true,
+      "users": [
+        {
+          "key": "chris",
+          "name": "Chris Doyle",
+          "role": "client_owner",
+          "email": "chris@example.test"
+        }
+      ],
+      "billing_contact_email": "arcus-billing@example.test"
+    },
+    {
+      "key": "veda",
+      "name": "Veda Cookware",
+      "currency": "INR",
+      "advance_required": true,
+      "finals_locked_until_paid": true,
+      "users": [
+        {
+          "key": "lakshmi",
+          "name": "Lakshmi Iyer",
+          "role": "client_owner",
+          "email": "lakshmi@example.test"
+        },
+        {
+          "key": "leela",
+          "name": "Leela Rao",
+          "role": "client_owner",
+          "email": "leela@example.test"
+        }
+      ],
+      "billing_contact_email": "veda-billing@example.test"
+    },
+    {
+      "key": "northwind",
+      "name": "Northwind Fans",
+      "currency": "INR",
+      "advance_required": true,
+      "finals_locked_until_paid": true,
+      "users": [
+        {
+          "key": "nisha",
+          "name": "Nisha Rao",
+          "role": "client_owner",
+          "invited": false,
+          "email": "nisha@example.test"
+        },
+        {
+          "key": "rahul",
+          "name": "Rahul Iyer",
+          "role": "client_reviewer",
+          "is_backup_approver": true,
+          "invited": false,
+          "email": "rahul@example.test"
+        }
+      ],
+      "billing_contact_email": "northwind-billing@example.test"
+    },
+    {
+      "key": "orbit",
+      "name": "Orbit Mobility",
+      "currency": "INR",
+      "users": [],
+      "billing_contact_email": "orbit-billing@example.test",
+      "advance_required": true,
+      "finals_locked_until_paid": true
+    },
+    {
+      "key": "brightlamps",
+      "name": "Bright Lamps",
+      "currency": "INR",
+      "users": [],
+      "billing_contact_email": "brightlamps-billing@example.test",
+      "advance_required": true,
+      "finals_locked_until_paid": true
+    }
+  ],
+  "projects": [
+    {
+      "code": "XP-2611-012",
+      "name": "Air fryer launch film",
+      "client": "lumen",
+      "stage": "in_production",
+      "value_minor": 42000000,
+      "currency": "INR",
+      "schedule": "50/50",
+      "included_rounds": 3,
+      "rounds_used": 2,
+      "brief_locked_at": "2026-11-12",
+      "original_due_date": "2026-11-26",
+      "current_due_date": "2026-11-27",
+      "client_wait_days": 1,
+      "health": "at_risk",
+      "ball_in_court": "studio",
+      "members": {
+        "arjun": "design_head",
+        "aman": "artist",
+        "kavya": "artist",
+        "rohan": "artist",
+        "ishaan": "artist",
+        "sara": "artist",
+        "priya": "client_owner"
+      },
+      "won_at": "2026-11-08T10:00:00+05:30",
+      "sales_owner": "meera",
+      "campaign_key": "lumen-launch-26",
+      "contract_days": 12,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": true,
+        "finals_locked_until_paid": true
+      },
+      "deliverables": [
+        {
+          "id": "XP-2611-012-hero",
+          "description": "Air fryer launch film",
+          "kind": "film",
+          "scope_revision": 1,
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 1
+        }
+      ],
+      "brief_snapshot": {
+        "revision": 1,
+        "calendar_version": "cal-1",
+        "workdays": 12,
+        "response_minutes": 480,
+        "include_rounds": 3,
+        "round_policy": "project",
+        "deliverable_ids": [
+          "XP-2611-012-hero"
+        ],
+        "terms": {
+          "advance_required": true,
+          "finals_locked_until_paid": true
+        },
+        "accepted_on": "2026-11-12",
+        "owner": "priya",
+        "studio_ready_by": "arjun"
+      },
+      "projected_finish": "2026-11-28"
+    },
+    {
+      "code": "XP-2611-009",
+      "name": "Wireless earbuds 15 s film",
+      "client": "kestrel",
+      "stage": "in_production",
+      "value_minor": 24000000,
+      "currency": "INR",
+      "schedule": "50/50",
+      "included_rounds": 3,
+      "rounds_used": 1,
+      "brief_locked_at": "2026-11-16",
+      "current_due_date": "2026-12-01",
+      "health": "on_track",
+      "ball_in_court": "client",
+      "members": {
+        "arjun": "design_head",
+        "rohan": "artist",
+        "ishaan": "artist",
+        "sara": "artist",
+        "riya": "client_owner",
+        "dev": "client_reviewer",
+        "anika": "client_reviewer"
+      },
+      "backup_approver": "anika",
+      "won_at": "2026-11-09T10:00:00+05:30",
+      "sales_owner": "meera",
+      "campaign_key": "kestrel-launch-26",
+      "contract_days": 13,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": true,
+        "finals_locked_until_paid": true
+      },
+      "original_due_date": "2026-12-01",
+      "deliverables": [
+        {
+          "id": "XP-2611-009-hero",
+          "description": "Wireless earbuds 15 s film",
+          "kind": "film",
+          "scope_revision": 1,
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 1
+        }
+      ],
+      "brief_snapshot": {
+        "revision": 1,
+        "calendar_version": "cal-1",
+        "workdays": 13,
+        "response_minutes": 480,
+        "include_rounds": 3,
+        "round_policy": "project",
+        "deliverable_ids": [
+          "XP-2611-009-hero"
+        ],
+        "terms": {
+          "advance_required": true,
+          "finals_locked_until_paid": true
+        },
+        "accepted_on": "2026-11-16",
+        "owner": "riya",
+        "studio_ready_by": "arjun"
+      }
+    },
+    {
+      "code": "XP-2611-006",
+      "name": "Smart AC 30 s film",
+      "client": "sora",
+      "stage": "in_production",
+      "value_minor": 60000000,
+      "currency": "INR",
+      "schedule": "40/40/20",
+      "included_rounds": 3,
+      "rounds_used": 3,
+      "current_due_date": "2026-11-25",
+      "client_wait_days": 2,
+      "health": "on_track",
+      "ball_in_court": "client",
+      "extra_round_requested": true,
+      "members": {
+        "arjun": "design_head",
+        "rohan": "artist",
+        "sara": "artist",
+        "neel": "client_owner"
+      },
+      "won_at": "2026-10-05T10:00:00+05:30",
+      "sales_owner": "meera",
+      "campaign_key": "sora-launch-26",
+      "contract_days": 12,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": false,
+        "finals_locked_until_paid": false
+      },
+      "brief_locked_at": "2026-11-09",
+      "original_due_date": "2026-11-23",
+      "deliverables": [
+        {
+          "id": "XP-2611-006-hero",
+          "description": "Smart AC 30 s film",
+          "kind": "film",
+          "scope_revision": 1,
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 1
+        }
+      ],
+      "brief_snapshot": {
+        "revision": 1,
+        "calendar_version": "cal-1",
+        "workdays": 12,
+        "response_minutes": 480,
+        "include_rounds": 3,
+        "round_policy": "project",
+        "deliverable_ids": [
+          "XP-2611-006-hero"
+        ],
+        "terms": {
+          "advance_required": false,
+          "finals_locked_until_paid": false
+        },
+        "accepted_on": "2026-11-09",
+        "owner": "neel",
+        "studio_ready_by": "arjun"
+      }
+    },
+    {
+      "code": "XP-2611-011",
+      "name": "Mechanical keyboard 360° spin",
+      "client": "arcus",
+      "stage": "in_production",
+      "value_minor": 180000,
+      "currency": "USD",
+      "schedule": "50/50",
+      "included_rounds": 3,
+      "rounds_used": 0,
+      "current_due_date": "2026-12-04",
+      "health": "on_track",
+      "ball_in_court": "studio",
+      "members": {
+        "arjun": "design_head",
+        "kavya": "artist",
+        "chris": "client_owner"
+      },
+      "won_at": "2026-11-10T10:00:00+05:30",
+      "sales_owner": "meera",
+      "campaign_key": "arcus-launch-26",
+      "contract_days": 12,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": true,
+        "finals_locked_until_paid": true
+      },
+      "brief_locked_at": "2026-11-20",
+      "original_due_date": "2026-12-04",
+      "deliverables": [
+        {
+          "id": "XP-2611-011-hero",
+          "description": "Mechanical keyboard 360° spin",
+          "kind": "film",
+          "scope_revision": 1,
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 1
+        }
+      ],
+      "brief_snapshot": {
+        "revision": 1,
+        "calendar_version": "cal-1",
+        "workdays": 12,
+        "response_minutes": 480,
+        "include_rounds": 3,
+        "round_policy": "project",
+        "deliverable_ids": [
+          "XP-2611-011-hero"
+        ],
+        "terms": {
+          "advance_required": true,
+          "finals_locked_until_paid": true
+        },
+        "accepted_on": "2026-11-20",
+        "owner": "chris",
+        "studio_ready_by": "arjun"
+      }
+    },
+    {
+      "code": "XP-2611-013",
+      "name": "Mixer grinder stills",
+      "client": "veda",
+      "stage": "kickoff",
+      "value_minor": 14000000,
+      "currency": "INR",
+      "schedule": "50/50",
+      "included_rounds": 3,
+      "rounds_used": 0,
+      "blocked_reason": "Waiting on CAD file",
+      "ball_in_court": "client",
+      "members": {
+        "arjun": "design_head",
+        "kavya": "artist",
+        "lakshmi": "client_owner"
+      },
+      "won_at": "2026-11-20T10:00:00+05:30",
+      "sales_owner": "meera",
+      "campaign_key": "veda-launch-26",
+      "contract_days": 12,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": true,
+        "finals_locked_until_paid": true
+      },
+      "deliverables": [
+        {
+          "id": "XP-2611-013-hero",
+          "description": "Mixer grinder stills",
+          "kind": "stills",
+          "scope_revision": 1,
+          "formats": [
+            "PNG"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "code": "XP-2611-014",
+      "name": "Ceiling fan hero film",
+      "client": "northwind",
+      "stage": "won",
+      "value_minor": 36000000,
+      "currency": "INR",
+      "schedule": "50/50",
+      "included_rounds": 3,
+      "won_at": "2026-11-24T09:40:00+05:30",
+      "po_number": "NWF/PO/2611/118",
+      "logged_by": "meera",
+      "deal_note": "Confirmed on email after two calls. Wants styleframes by Dec 4. Pushed back hard on price; flag out-of-scope asks early.",
+      "members": {},
+      "sales_owner": "meera",
+      "campaign_key": "northwind-launch-26",
+      "contract_days": 12,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": true,
+        "finals_locked_until_paid": true
+      },
+      "deliverables": [
+        {
+          "id": "XP-2611-014-hero",
+          "description": "Ceiling fan hero film",
+          "kind": "film",
+          "scope_revision": 1,
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 1,
+          "duration_seconds": 30
+        },
+        {
+          "id": "XP-2611-014-9x16",
+          "description": "Crop of approved 30 s edit",
+          "scope_revision": 1,
+          "kind": "film",
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "9:16",
+          "duration_seconds": 30,
+          "quantity": 1
+        },
+        {
+          "id": "XP-2611-014-1x1",
+          "description": "Crop of approved 30 s edit",
+          "scope_revision": 1,
+          "kind": "film",
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "1:1",
+          "duration_seconds": 30,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "XP-2610-004",
+      "name": "Pressure cooker 15 s film",
+      "client": "veda",
+      "stage": "delivered",
+      "value_minor": 30000000,
+      "currency": "INR",
+      "schedule": "50/50",
+      "finals_locked": true,
+      "members": {
+        "arjun": "design_head",
+        "rohan": "artist",
+        "leela": "client_owner"
+      },
+      "won_at": "2026-10-01T10:00:00+05:30",
+      "sales_owner": "meera",
+      "campaign_key": "veda-launch-26",
+      "contract_days": 12,
+      "calendar_version": "cal-1",
+      "payment_terms": {
+        "advance_required": true,
+        "finals_locked_until_paid": true
+      },
+      "brief_locked_at": "2026-10-08",
+      "original_due_date": "2026-10-22",
+      "current_due_date": "2026-10-22",
+      "deliverables": [
+        {
+          "id": "XP-2610-004-hero",
+          "description": "Pressure cooker 15 s film",
+          "kind": "film",
+          "scope_revision": 1,
+          "formats": [
+            "MP4"
+          ],
+          "aspect_ratio": "16:9",
+          "acceptance": "Approved product finish and supplied brand artwork",
+          "quantity": 1
+        }
+      ],
+      "brief_snapshot": {
+        "revision": 1,
+        "calendar_version": "cal-1",
+        "workdays": 12,
+        "response_minutes": 480,
+        "include_rounds": 3,
+        "round_policy": "project",
+        "deliverable_ids": [
+          "XP-2610-004-hero"
+        ],
+        "terms": {
+          "advance_required": true,
+          "finals_locked_until_paid": true
+        },
+        "accepted_on": "2026-10-08",
+        "owner": "leela",
+        "studio_ready_by": "arjun"
+      }
+    }
+  ],
+  "prospects": [
+    {
+      "name": "E-scooter 20 s film",
+      "client": "orbit",
+      "stage": "quoted",
+      "value_minor": 28000000,
+      "currency": "INR",
+      "quote_sent_at": "2026-11-18",
+      "sales_owner": "meera"
+    },
+    {
+      "name": "Soundbar 30 s film",
+      "client": "kestrel",
+      "stage": "quoted",
+      "value_minor": 23000000,
+      "currency": "INR",
+      "quote_sent_at": "2026-11-12",
+      "sales_owner": "meera"
+    },
+    {
+      "name": "Dishwasher stills",
+      "client": "lumen",
+      "stage": "quoted",
+      "value_minor": 11000000,
+      "currency": "INR",
+      "quote_sent_at": "2026-11-22",
+      "sales_owner": "meera"
+    },
+    {
+      "name": "Lamp range stills",
+      "client": "brightlamps",
+      "stage": "lost",
+      "value_minor": 9000000,
+      "currency": "INR",
+      "lost_reason": "Price",
+      "sales_owner": "siddharth"
+    }
+  ],
+  "invoices": [
+    {
+      "number": "INV-2611-041",
+      "project": "XP-2611-012",
+      "label": "Advance 50%",
+      "total_minor": 21000000,
+      "currency": "INR",
+      "due_date": "2026-11-15",
+      "status": "paid",
+      "payments": [
+        {
+          "received_on": "2026-11-11",
+          "amount_minor": 21000000,
+          "tds_minor": 0,
+          "mode": "bank_transfer",
+          "id": "INV-2611-041-pay-1",
+          "reference": "DEMO-INV-2611-041"
+        }
+      ],
+      "issue_date": "2026-11-10",
+      "subtotal_minor": 21000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2611-012-i1"
+    },
+    {
+      "number": "INV-2610-033",
+      "project": "XP-2610-004",
+      "label": "Balance 50%",
+      "total_minor": 15000000,
+      "currency": "INR",
+      "due_date": "2026-10-31",
+      "status": "overdue",
+      "payments": [],
+      "issue_date": "2026-10-27",
+      "subtotal_minor": 15000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2610-004-i2"
+    },
+    {
+      "number": "INV-2610-038",
+      "project": "XP-2611-006",
+      "label": "Part 2 of 3 · 40%",
+      "total_minor": 24000000,
+      "currency": "INR",
+      "due_date": "2026-11-10",
+      "status": "overdue",
+      "payments": [],
+      "issue_date": "2026-10-30",
+      "subtotal_minor": 24000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2611-006-i2"
+    },
+    {
+      "number": "INV-2611-046",
+      "project": "XP-2611-014",
+      "label": "Advance 50%",
+      "total_minor": 18000000,
+      "currency": "INR",
+      "due_date": "2026-11-27",
+      "status": "sent",
+      "payments": [],
+      "issue_date": "2026-11-24",
+      "subtotal_minor": 18000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2611-014-i1"
+    },
+    {
+      "number": "INV-2611-044",
+      "project": "XP-2611-009",
+      "label": "Advance 50%",
+      "total_minor": 12000000,
+      "currency": "INR",
+      "due_date": "2026-11-28",
+      "status": "partly_paid",
+      "payments": [
+        {
+          "received_on": "2026-11-20",
+          "amount_minor": 5400000,
+          "tds_minor": 600000,
+          "mode": "bank_transfer",
+          "id": "INV-2611-044-pay-1",
+          "reference": "DEMO-INV-2611-044"
+        }
+      ],
+      "issue_date": "2026-11-10",
+      "subtotal_minor": 12000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2611-009-i1"
+    },
+    {
+      "number": "INV-2611-045",
+      "project": "XP-2611-011",
+      "label": "Advance 50%",
+      "total_minor": 90000,
+      "currency": "USD",
+      "due_date": "2026-11-30",
+      "status": "sent",
+      "payments": [],
+      "issue_date": "2026-11-11",
+      "subtotal_minor": 90000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2611-011-i1"
+    },
+    {
+      "number": "INV-2610-020",
+      "project": "XP-2610-004",
+      "label": "Advance",
+      "total_minor": 15000000,
+      "currency": "INR",
+      "issue_date": "2026-10-02",
+      "due_date": "2026-10-02",
+      "status": "paid",
+      "payments": [
+        {
+          "received_on": "2026-10-02",
+          "amount_minor": 15000000,
+          "tds_minor": 0,
+          "mode": "bank_transfer",
+          "id": "INV-2610-020-pay-1",
+          "reference": "DEMO-INV-2610-020"
+        }
+      ],
+      "subtotal_minor": 15000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2610-004-i1"
+    },
+    {
+      "number": "INV-2610-021",
+      "project": "XP-2611-006",
+      "label": "Advance",
+      "total_minor": 24000000,
+      "currency": "INR",
+      "issue_date": "2026-10-06",
+      "due_date": "2026-10-06",
+      "status": "paid",
+      "payments": [
+        {
+          "received_on": "2026-10-06",
+          "amount_minor": 24000000,
+          "tds_minor": 0,
+          "mode": "bank_transfer",
+          "id": "INV-2610-021-pay-1",
+          "reference": "DEMO-INV-2610-021"
+        }
+      ],
+      "subtotal_minor": 24000000,
+      "tax_minor": 0,
+      "obligation_id": "XP-2611-006-i1"
+    }
+  ],
+  "permission_expectations": {
+    "_about": "Turn each line into an automated test. 'sees' lists must match exactly; nothing else may appear in lists, search, mentions, notifications or exports.",
+    "kavya_artist": {
+      "sees_projects": [
+        "XP-2611-011",
+        "XP-2611-013",
+        "XP-2611-012"
+      ],
+      "never_sees": [
+        "XP-2611-014",
+        "XP-2611-009",
+        "XP-2611-006",
+        "XP-2610-004",
+        "all prospects",
+        "all invoices",
+        "Revenue tab",
+        "deal notes",
+        "client email or phone",
+        "value_minor on any project",
+        "/clients page or any client directory API (404)"
+      ]
+    },
+    "aman_freelance_artist": {
+      "sees_projects": [
+        "XP-2611-012"
+      ],
+      "after_2026-12-15": "cannot sign in"
+    },
+    "arjun_design_head": {
+      "sees_projects": "all projects including XP-2611-014",
+      "sees_prospects": "names, clients and dates, no value_minor",
+      "never_sees": [
+        "invoice amounts",
+        "payment amounts",
+        "Revenue tab",
+        "PO file for XP-2611-014",
+        "deal notes (dealNotes omitted from project payloads)",
+        "client company billing details (billingName, gstin, billingAddress, billingContactEmail)"
+      ]
+    },
+    "meera_sales": {
+      "allows": [
+        "record invoices",
+        "price changes",
+        "record advances",
+        "audited early release"
+      ],
+      "denies": [
+        "team load",
+        "admin settings",
+        "raw audit log",
+        "client-side drafts"
+      ]
+    },
+    "riya_client_owner": {
+      "sees_projects": [
+        "XP-2611-009"
+      ],
+      "sees_invoices": [
+        "INV-2611-044"
+      ],
+      "never_sees": [
+        "internal thread",
+        "internal versions",
+        "other companies",
+        "prospects including Soundbar 30 s film",
+        "/clients page or any client directory API (404)",
+        "internal studio milestone edit reasons"
+      ]
+    },
+    "dev_client_reviewer": {
+      "sees_projects": [
+        "XP-2611-009"
+      ],
+      "never_sees": [
+        "any invoice",
+        "change request prices",
+        "internal thread"
+      ]
+    },
+    "nisha_client_owner": {
+      "sees_projects": [],
+      "note": "Not invited until the Design Head accepts XP-2611-014"
+    },
+    "lakshmi_client_owner": {
+      "sees_projects": [
+        "XP-2611-013"
+      ],
+      "never_sees": [
+        "XP-2610-004",
+        "invoices for XP-2610-004"
+      ]
+    },
+    "anika_backup": {
+      "sees_projects": [
+        "XP-2611-009"
+      ],
+      "allows": [
+        "submit round",
+        "approve creative version"
+      ],
+      "denies": [
+        "approve priced change",
+        "confirm brief",
+        "view invoice"
+      ]
+    },
+    "admin_only_test": {
+      "setup": "clone Siddharth with admin as sole role",
+      "allows": [
+        "record payment",
+        "void invoice",
+        "manage users"
+      ],
+      "denies": [
+        "read private client-side draft content"
+      ]
+    },
+    "client_comment_isolation": {
+      "applies_to": "all client users (client_owner and client_reviewer)",
+      "denies": [
+        "read any comment with audience = 'studio'",
+        "read any comment attached to a version whose visibility is not 'shared'",
+        "GET /projects/:code/review/:versionId for a non-shared version -> 404",
+        "POST /api/projects/:code/review-decision on a non-shared or unknown version -> 404",
+        "POST /api/milestones/:id/versions -> 404",
+        "POST /api/versions/:id/share -> 404"
+      ]
+    }
+  },
+  "obligations": [
+    {
+      "id": "XP-2611-012-i1",
+      "project": "XP-2611-012",
+      "principal_minor": 21000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2611-012-i2",
+      "project": "XP-2611-012",
+      "principal_minor": 21000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "delivery"
+    },
+    {
+      "id": "XP-2611-009-i1",
+      "project": "XP-2611-009",
+      "principal_minor": 12000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2611-009-i2",
+      "project": "XP-2611-009",
+      "principal_minor": 12000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "delivery"
+    },
+    {
+      "id": "XP-2611-006-i1",
+      "project": "XP-2611-006",
+      "principal_minor": 24000000,
+      "currency": "INR",
+      "percent": 40,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2611-006-i2",
+      "project": "XP-2611-006",
+      "principal_minor": 24000000,
+      "currency": "INR",
+      "percent": 40,
+      "release_required": true,
+      "trigger": "milestone_approval"
+    },
+    {
+      "id": "XP-2611-006-i3",
+      "project": "XP-2611-006",
+      "principal_minor": 12000000,
+      "currency": "INR",
+      "percent": 20,
+      "release_required": true,
+      "trigger": "delivery"
+    },
+    {
+      "id": "XP-2611-011-i1",
+      "project": "XP-2611-011",
+      "principal_minor": 90000,
+      "currency": "USD",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2611-011-i2",
+      "project": "XP-2611-011",
+      "principal_minor": 90000,
+      "currency": "USD",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "delivery"
+    },
+    {
+      "id": "XP-2611-013-i1",
+      "project": "XP-2611-013",
+      "principal_minor": 7000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2611-013-i2",
+      "project": "XP-2611-013",
+      "principal_minor": 7000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "delivery"
+    },
+    {
+      "id": "XP-2611-014-i1",
+      "project": "XP-2611-014",
+      "principal_minor": 18000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2611-014-i2",
+      "project": "XP-2611-014",
+      "principal_minor": 18000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "delivery"
+    },
+    {
+      "id": "XP-2610-004-i1",
+      "project": "XP-2610-004",
+      "principal_minor": 15000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "won"
+    },
+    {
+      "id": "XP-2610-004-i2",
+      "project": "XP-2610-004",
+      "principal_minor": 15000000,
+      "currency": "INR",
+      "percent": 50,
+      "release_required": true,
+      "trigger": "delivery"
+    }
+  ],
+  "advance_overrides": [
+    {
+      "project": "XP-2611-009",
+      "kind": "advance_before_lock",
+      "actor": "meera",
+      "at": "2026-11-16T09:00:00+05:30",
+      "reason": "Approved demo credit exception while client Accounts processes the advance",
+      "settles_debt": false
+    },
+    {
+      "project": "XP-2611-011",
+      "kind": "advance_before_lock",
+      "actor": "meera",
+      "at": "2026-11-20T09:00:00+05:30",
+      "reason": "Approved demo production start while international wire is pending",
+      "settles_debt": false
+    }
+  ],
+  "dated_bookings": [
+    {
+      "artist": "rohan",
+      "project": "XP-2611-012",
+      "date": "2026-11-23",
+      "minutes": 480
+    },
+    {
+      "artist": "rohan",
+      "project": "XP-2611-012",
+      "date": "2026-11-24",
+      "minutes": 480
+    },
+    {
+      "artist": "rohan",
+      "project": "XP-2611-012",
+      "date": "2026-11-25",
+      "minutes": 480
+    },
+    {
+      "artist": "rohan",
+      "project": "XP-2611-012",
+      "date": "2026-11-26",
+      "minutes": 480
+    },
+    {
+      "artist": "rohan",
+      "project": "XP-2611-012",
+      "date": "2026-11-27",
+      "minutes": 480
+    },
+    {
+      "artist": "rohan",
+      "project": "XP-2611-012",
+      "date": "2026-11-28",
+      "minutes": 480
+    },
+    {
+      "artist": "kavya",
+      "project": "XP-2611-011",
+      "date": "2026-11-23",
+      "minutes": 480
+    },
+    {
+      "artist": "kavya",
+      "project": "XP-2611-011",
+      "date": "2026-11-24",
+      "minutes": 480
+    },
+    {
+      "artist": "kavya",
+      "project": "XP-2611-011",
+      "date": "2026-11-25",
+      "minutes": 480
+    },
+    {
+      "artist": "kavya",
+      "project": "XP-2611-011",
+      "date": "2026-11-26",
+      "minutes": 480
+    },
+    {
+      "artist": "ishaan",
+      "project": "XP-2611-012",
+      "date": "2026-11-23",
+      "minutes": 480
+    },
+    {
+      "artist": "ishaan",
+      "project": "XP-2611-012",
+      "date": "2026-11-24",
+      "minutes": 480
+    },
+    {
+      "artist": "ishaan",
+      "project": "XP-2611-012",
+      "date": "2026-11-25",
+      "minutes": 480
+    },
+    {
+      "artist": "sara",
+      "project": "XP-2611-006",
+      "date": "2026-11-23",
+      "minutes": 480
+    },
+    {
+      "artist": "sara",
+      "project": "XP-2611-006",
+      "date": "2026-11-24",
+      "minutes": 480
+    },
+    {
+      "artist": "sara",
+      "project": "XP-2611-006",
+      "date": "2026-11-25",
+      "minutes": 480
+    },
+    {
+      "artist": "aman",
+      "project": "XP-2611-012",
+      "date": "2026-11-23",
+      "minutes": 480
+    },
+    {
+      "artist": "aman",
+      "project": "XP-2611-012",
+      "date": "2026-11-24",
+      "minutes": 480
+    }
+  ],
+  "review_rounds": [
+    {
+      "id": "XP-2611-012-m1-v1-r1",
+      "project": "XP-2611-012",
+      "version": "XP-2611-012-m1-v1",
+      "ordinal": 1,
+      "counted": true,
+      "submitted_by": "priya",
+      "comment_revisions": [
+        {
+          "comment": "XP-2611-012-m1-v1-r1-c1",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m1-v1-r1-c2",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m1-v1-r1-c3",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m1-v1-r1-c4",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2",
+      "project": "XP-2611-012",
+      "version": "XP-2611-012-m4-v1",
+      "ordinal": 2,
+      "counted": true,
+      "submitted_by": "priya",
+      "comment_revisions": [
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c1",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c2",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c3",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c4",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c5",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c6",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-012-m4-v1-r2-c7",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "XP-2611-009-m3-v1-r1",
+      "project": "XP-2611-009",
+      "version": "XP-2611-009-m3-v1",
+      "ordinal": 1,
+      "counted": true,
+      "submitted_by": "riya",
+      "comment_revisions": [
+        {
+          "comment": "XP-2611-009-m3-v1-r1-c1",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-009-m3-v1-r1-c2",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-009-m3-v1-r1-c3",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-009-m3-v1-r1-c4",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-009-m3-v1-r1-c5",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "XP-2611-006-m1-v1-r1",
+      "project": "XP-2611-006",
+      "version": "XP-2611-006-m1-v1",
+      "ordinal": 1,
+      "counted": true,
+      "submitted_by": "neel",
+      "comment_revisions": [
+        {
+          "comment": "XP-2611-006-m1-v1-r1-c1",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-006-m1-v1-r1-c2",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "XP-2611-006-m3-v1-r2",
+      "project": "XP-2611-006",
+      "version": "XP-2611-006-m3-v1",
+      "ordinal": 2,
+      "counted": true,
+      "submitted_by": "neel",
+      "comment_revisions": [
+        {
+          "comment": "XP-2611-006-m3-v1-r2-c1",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-006-m3-v1-r2-c2",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "XP-2611-006-m6-v1-r3",
+      "project": "XP-2611-006",
+      "version": "XP-2611-006-m6-v1",
+      "ordinal": 3,
+      "counted": true,
+      "submitted_by": "neel",
+      "comment_revisions": [
+        {
+          "comment": "XP-2611-006-m6-v1-r3-c1",
+          "revision": 1
+        },
+        {
+          "comment": "XP-2611-006-m6-v1-r3-c2",
+          "revision": 1
+        }
+      ]
+    }
+  ],
+  "versions": [
+    {
+      "id": "XP-2611-012-m1-v1",
+      "milestone": "XP-2611-012-m1",
+      "deliverable_id": "XP-2611-012-hero",
+      "number": 1,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-012-m1-v1-image1",
+        "XP-2611-012-m1-v1-image2"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m1-v2",
+      "milestone": "XP-2611-012-m1",
+      "deliverable_id": "XP-2611-012-hero",
+      "number": 2,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-012-m1-v2-image1",
+        "XP-2611-012-m1-v2-image2"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m4-v1",
+      "milestone": "XP-2611-012-m4",
+      "deliverable_id": "XP-2611-012-hero",
+      "number": 1,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-012-m4-v1-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m4-v2",
+      "milestone": "XP-2611-012-m4",
+      "deliverable_id": "XP-2611-012-hero",
+      "number": 2,
+      "visibility": "internal",
+      "asset_ids": [
+        "XP-2611-012-m4-v2-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-009-m3-v1",
+      "milestone": "XP-2611-009-m3",
+      "deliverable_id": "XP-2611-009-hero",
+      "number": 1,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-009-m3-v1-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-009-m3-v2",
+      "milestone": "XP-2611-009-m3",
+      "deliverable_id": "XP-2611-009-hero",
+      "number": 2,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-009-m3-v2-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-006-m1-v1",
+      "milestone": "XP-2611-006-m1",
+      "deliverable_id": "XP-2611-006-hero",
+      "number": 1,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-006-m1-v1-image1",
+        "XP-2611-006-m1-v1-image2"
+      ]
+    },
+    {
+      "id": "XP-2611-006-m1-v2",
+      "milestone": "XP-2611-006-m1",
+      "deliverable_id": "XP-2611-006-hero",
+      "number": 2,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-006-m1-v2-image1",
+        "XP-2611-006-m1-v2-image2"
+      ]
+    },
+    {
+      "id": "XP-2611-006-m3-v1",
+      "milestone": "XP-2611-006-m3",
+      "deliverable_id": "XP-2611-006-hero",
+      "number": 1,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-006-m3-v1-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-006-m3-v2",
+      "milestone": "XP-2611-006-m3",
+      "deliverable_id": "XP-2611-006-hero",
+      "number": 2,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-006-m3-v2-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-006-m6-v1",
+      "milestone": "XP-2611-006-m6",
+      "deliverable_id": "XP-2611-006-hero",
+      "number": 1,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-006-m6-v1-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-006-m6-v2",
+      "milestone": "XP-2611-006-m6",
+      "deliverable_id": "XP-2611-006-hero",
+      "number": 2,
+      "visibility": "shared",
+      "asset_ids": [
+        "XP-2611-006-m6-v2-clip"
+      ]
+    },
+    {
+      "id": "XP-2611-011-m2-v1",
+      "milestone": "XP-2611-011-m2",
+      "deliverable_id": "XP-2611-011-hero",
+      "number": 1,
+      "visibility": "internal",
+      "asset_ids": [
+        "XP-2611-011-m2-v1-clip"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "XP-2611-012-m1-v1-r1-c1",
+      "version": "XP-2611-012-m1-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m1-v1-image1",
+      "anchor": {
+        "type": "pin",
+        "x_pct": 20,
+        "y_pct": 40
+      },
+      "body": "Adjust approved finish on detail 1",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m1-v2",
+        "asset_id": "XP-2611-012-m1-v2-image1",
+        "anchor": {
+          "type": "pin",
+          "x_pct": 20,
+          "y_pct": 40
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m1-v1-r1-c2",
+      "version": "XP-2611-012-m1-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m1-v1-image2",
+      "anchor": {
+        "type": "pin",
+        "x_pct": 21,
+        "y_pct": 41
+      },
+      "body": "Adjust approved finish on detail 2",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m1-v2",
+        "asset_id": "XP-2611-012-m1-v2-image2",
+        "anchor": {
+          "type": "pin",
+          "x_pct": 21,
+          "y_pct": 41
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m1-v1-r1-c3",
+      "version": "XP-2611-012-m1-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m1-v1-image1",
+      "anchor": {
+        "type": "pin",
+        "x_pct": 22,
+        "y_pct": 42
+      },
+      "body": "Adjust approved finish on detail 3",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m1-v2",
+        "asset_id": "XP-2611-012-m1-v2-image1",
+        "anchor": {
+          "type": "pin",
+          "x_pct": 22,
+          "y_pct": 42
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m1-v1-r1-c4",
+      "version": "XP-2611-012-m1-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m1-v1-image2",
+      "anchor": {
+        "type": "pin",
+        "x_pct": 23,
+        "y_pct": 43
+      },
+      "body": "Adjust approved finish on detail 4",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m1-v2",
+        "asset_id": "XP-2611-012-m1-v2-image2",
+        "anchor": {
+          "type": "pin",
+          "x_pct": 23,
+          "y_pct": 43
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c1",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 100,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 1",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m4-v2",
+        "asset_id": "XP-2611-012-m4-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 100,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c2",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 101,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 2",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m4-v2",
+        "asset_id": "XP-2611-012-m4-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 101,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c3",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 102,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 3",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m4-v2",
+        "asset_id": "XP-2611-012-m4-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 102,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c4",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 103,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 4",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m4-v2",
+        "asset_id": "XP-2611-012-m4-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 103,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c5",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 104,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 5",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-012-m4-v2",
+        "asset_id": "XP-2611-012-m4-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 104,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c6",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 105,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 6",
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "id": "XP-2611-012-m4-v1-r2-c7",
+      "version": "XP-2611-012-m4-v1",
+      "revision": 1,
+      "author": "priya",
+      "asset_id": "XP-2611-012-m4-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 106,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 7",
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "id": "XP-2611-009-m3-v1-r1-c1",
+      "version": "XP-2611-009-m3-v1",
+      "revision": 1,
+      "author": "riya",
+      "asset_id": "XP-2611-009-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 100,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 1",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-009-m3-v2",
+        "asset_id": "XP-2611-009-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 100,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-009-m3-v1-r1-c2",
+      "version": "XP-2611-009-m3-v1",
+      "revision": 1,
+      "author": "riya",
+      "asset_id": "XP-2611-009-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 101,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 2",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-009-m3-v2",
+        "asset_id": "XP-2611-009-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 101,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-009-m3-v1-r1-c3",
+      "version": "XP-2611-009-m3-v1",
+      "revision": 1,
+      "author": "riya",
+      "asset_id": "XP-2611-009-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 102,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 3",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-009-m3-v2",
+        "asset_id": "XP-2611-009-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 102,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-009-m3-v1-r1-c4",
+      "version": "XP-2611-009-m3-v1",
+      "revision": 1,
+      "author": "riya",
+      "asset_id": "XP-2611-009-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 103,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 4",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-009-m3-v2",
+        "asset_id": "XP-2611-009-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 103,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-009-m3-v1-r1-c5",
+      "version": "XP-2611-009-m3-v1",
+      "revision": 1,
+      "author": "riya",
+      "asset_id": "XP-2611-009-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 104,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 5",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-009-m3-v2",
+        "asset_id": "XP-2611-009-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 104,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-006-m1-v1-r1-c1",
+      "version": "XP-2611-006-m1-v1",
+      "revision": 1,
+      "author": "neel",
+      "asset_id": "XP-2611-006-m1-v1-image1",
+      "anchor": {
+        "type": "pin",
+        "x_pct": 20,
+        "y_pct": 40
+      },
+      "body": "Adjust approved finish on detail 1",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-006-m1-v2",
+        "asset_id": "XP-2611-006-m1-v2-image1",
+        "anchor": {
+          "type": "pin",
+          "x_pct": 20,
+          "y_pct": 40
+        }
+      }
+    },
+    {
+      "id": "XP-2611-006-m1-v1-r1-c2",
+      "version": "XP-2611-006-m1-v1",
+      "revision": 1,
+      "author": "neel",
+      "asset_id": "XP-2611-006-m1-v1-image2",
+      "anchor": {
+        "type": "pin",
+        "x_pct": 21,
+        "y_pct": 41
+      },
+      "body": "Adjust approved finish on detail 2",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-006-m1-v2",
+        "asset_id": "XP-2611-006-m1-v2-image2",
+        "anchor": {
+          "type": "pin",
+          "x_pct": 21,
+          "y_pct": 41
+        }
+      }
+    },
+    {
+      "id": "XP-2611-006-m3-v1-r2-c1",
+      "version": "XP-2611-006-m3-v1",
+      "revision": 1,
+      "author": "neel",
+      "asset_id": "XP-2611-006-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 100,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 1",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-006-m3-v2",
+        "asset_id": "XP-2611-006-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 100,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-006-m3-v1-r2-c2",
+      "version": "XP-2611-006-m3-v1",
+      "revision": 1,
+      "author": "neel",
+      "asset_id": "XP-2611-006-m3-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 101,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 2",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-006-m3-v2",
+        "asset_id": "XP-2611-006-m3-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 101,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-006-m6-v1-r3-c1",
+      "version": "XP-2611-006-m6-v1",
+      "revision": 1,
+      "author": "neel",
+      "asset_id": "XP-2611-006-m6-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 100,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 1",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-006-m6-v2",
+        "asset_id": "XP-2611-006-m6-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 100,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "XP-2611-006-m6-v1-r3-c2",
+      "version": "XP-2611-006-m6-v1",
+      "revision": 1,
+      "author": "neel",
+      "asset_id": "XP-2611-006-m6-v1-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 101,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Adjust approved finish on detail 2",
+      "status": "resolved",
+      "resolution": {
+        "version": "XP-2611-006-m6-v2",
+        "asset_id": "XP-2611-006-m6-v2-clip",
+        "anchor": {
+          "type": "frame",
+          "source_frame": 101,
+          "fps_num": 25,
+          "fps_den": 1
+        }
+      }
+    },
+    {
+      "id": "kestrel-draft-1",
+      "version": "XP-2611-009-m3-v2",
+      "author": "riya",
+      "revision": 1,
+      "asset_id": "XP-2611-009-m3-v2-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 112,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Match the matte finish.",
+      "status": "draft",
+      "conflicts_with": null
+    },
+    {
+      "id": "kestrel-draft-2",
+      "version": "XP-2611-009-m3-v2",
+      "author": "dev",
+      "revision": 1,
+      "asset_id": "XP-2611-009-m3-v2-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 178,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Enlarge the logo.",
+      "status": "draft",
+      "conflicts_with": null
+    },
+    {
+      "id": "kestrel-draft-3",
+      "version": "XP-2611-009-m3-v2",
+      "author": "dev",
+      "revision": 1,
+      "asset_id": "XP-2611-009-m3-v2-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 295,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Make the LED warmer.",
+      "status": "draft",
+      "conflicts_with": "kestrel-draft-4"
+    },
+    {
+      "id": "kestrel-draft-4",
+      "version": "XP-2611-009-m3-v2",
+      "author": "anika",
+      "revision": 1,
+      "asset_id": "XP-2611-009-m3-v2-clip",
+      "anchor": {
+        "type": "frame",
+        "source_frame": 295,
+        "fps_num": 25,
+        "fps_den": 1
+      },
+      "body": "Keep the LED cool white.",
+      "status": "draft",
+      "conflicts_with": "kestrel-draft-3"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "XP-2611-012-m0",
+      "project": "XP-2611-012",
+      "name": "Brief and assets locked",
+      "ordinal": 1,
+      "planned_days": 0,
+      "status": "done",
+      "planned_start": "2026-11-12",
+      "planned_end": "2026-11-12",
+      "actual_start": "2026-11-12",
+      "actual_end": "2026-11-12",
+      "projected_end": "2026-11-12",
+      "owner_ids": [
+        "arjun",
+        "priya"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m1",
+      "project": "XP-2611-012",
+      "name": "Styleframes",
+      "ordinal": 2,
+      "planned_days": 2,
+      "status": "done",
+      "planned_start": "2026-11-13",
+      "planned_end": "2026-11-14",
+      "actual_start": "2026-11-13",
+      "actual_end": "2026-11-14",
+      "projected_end": "2026-11-14",
+      "owner_ids": [
+        "aman"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m2",
+      "project": "XP-2611-012",
+      "name": "3D modeling",
+      "ordinal": 3,
+      "planned_days": 2,
+      "status": "done",
+      "planned_start": "2026-11-16",
+      "planned_end": "2026-11-17",
+      "actual_start": "2026-11-16",
+      "actual_end": "2026-11-18",
+      "projected_end": "2026-11-18",
+      "owner_ids": [
+        "kavya"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m3",
+      "project": "XP-2611-012",
+      "name": "Look-dev and materials",
+      "ordinal": 4,
+      "planned_days": 2,
+      "status": "done",
+      "planned_start": "2026-11-18",
+      "planned_end": "2026-11-19",
+      "actual_start": "2026-11-19",
+      "actual_end": "2026-11-20",
+      "projected_end": "2026-11-20",
+      "owner_ids": [
+        "rohan"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m4",
+      "project": "XP-2611-012",
+      "name": "Animation",
+      "ordinal": 5,
+      "planned_days": 2,
+      "status": "changes_requested",
+      "planned_start": "2026-11-20",
+      "planned_end": "2026-11-21",
+      "actual_start": "2026-11-21",
+      "actual_end": null,
+      "projected_end": "2026-11-24",
+      "owner_ids": [
+        "ishaan"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m5",
+      "project": "XP-2611-012",
+      "name": "Lighting and rendering",
+      "ordinal": 6,
+      "planned_days": 2,
+      "status": "not_started",
+      "planned_start": "2026-11-23",
+      "planned_end": "2026-11-24",
+      "actual_start": null,
+      "actual_end": null,
+      "projected_end": "2026-11-26",
+      "owner_ids": [
+        "rohan"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m6",
+      "project": "XP-2611-012",
+      "name": "Comp, edit and sound",
+      "ordinal": 7,
+      "planned_days": 1,
+      "status": "not_started",
+      "planned_start": "2026-11-25",
+      "planned_end": "2026-11-25",
+      "actual_start": null,
+      "actual_end": null,
+      "projected_end": "2026-11-27",
+      "owner_ids": [
+        "sara"
+      ]
+    },
+    {
+      "id": "XP-2611-012-m7",
+      "project": "XP-2611-012",
+      "name": "Final delivery",
+      "ordinal": 8,
+      "planned_days": 1,
+      "status": "not_started",
+      "planned_start": "2026-11-26",
+      "planned_end": "2026-11-26",
+      "actual_start": null,
+      "actual_end": null,
+      "projected_end": "2026-11-28",
+      "owner_ids": [
+        "arjun",
+        "priya"
+      ]
+    },
+    {
+      "id": "XP-2611-009-m0",
+      "project": "XP-2611-009",
+      "name": "Brief and assets locked",
+      "ordinal": 1,
+      "planned_days": 0,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-009-m1",
+      "project": "XP-2611-009",
+      "name": "Styleframes",
+      "ordinal": 2,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-009-m2",
+      "project": "XP-2611-009",
+      "name": "3D modeling",
+      "ordinal": 3,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-009-m3",
+      "project": "XP-2611-009",
+      "name": "Look-dev and materials",
+      "ordinal": 4,
+      "planned_days": 2,
+      "status": "with_client"
+    },
+    {
+      "id": "XP-2611-009-m4",
+      "project": "XP-2611-009",
+      "name": "Animation",
+      "ordinal": 5,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-009-m5",
+      "project": "XP-2611-009",
+      "name": "Lighting and rendering",
+      "ordinal": 6,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-009-m6",
+      "project": "XP-2611-009",
+      "name": "Comp, edit and sound",
+      "ordinal": 7,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-009-m7",
+      "project": "XP-2611-009",
+      "name": "Final delivery",
+      "ordinal": 8,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-006-m0",
+      "project": "XP-2611-006",
+      "name": "Brief and assets locked",
+      "ordinal": 1,
+      "planned_days": 0,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-006-m1",
+      "project": "XP-2611-006",
+      "name": "Styleframes",
+      "ordinal": 2,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-006-m2",
+      "project": "XP-2611-006",
+      "name": "3D modeling",
+      "ordinal": 3,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-006-m3",
+      "project": "XP-2611-006",
+      "name": "Look-dev and materials",
+      "ordinal": 4,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-006-m4",
+      "project": "XP-2611-006",
+      "name": "Animation",
+      "ordinal": 5,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-006-m5",
+      "project": "XP-2611-006",
+      "name": "Lighting and rendering",
+      "ordinal": 6,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-006-m6",
+      "project": "XP-2611-006",
+      "name": "Comp, edit and sound",
+      "ordinal": 7,
+      "planned_days": 1,
+      "status": "with_client"
+    },
+    {
+      "id": "XP-2611-006-m7",
+      "project": "XP-2611-006",
+      "name": "Final delivery",
+      "ordinal": 8,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-011-m0",
+      "project": "XP-2611-011",
+      "name": "Brief and assets locked",
+      "ordinal": 1,
+      "planned_days": 0,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-011-m1",
+      "project": "XP-2611-011",
+      "name": "Styleframes",
+      "ordinal": 2,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2611-011-m2",
+      "project": "XP-2611-011",
+      "name": "3D modeling",
+      "ordinal": 3,
+      "planned_days": 2,
+      "status": "in_progress"
+    },
+    {
+      "id": "XP-2611-011-m3",
+      "project": "XP-2611-011",
+      "name": "Look-dev and materials",
+      "ordinal": 4,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-011-m4",
+      "project": "XP-2611-011",
+      "name": "Animation",
+      "ordinal": 5,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-011-m5",
+      "project": "XP-2611-011",
+      "name": "Lighting and rendering",
+      "ordinal": 6,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-011-m6",
+      "project": "XP-2611-011",
+      "name": "Comp, edit and sound",
+      "ordinal": 7,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-011-m7",
+      "project": "XP-2611-011",
+      "name": "Final delivery",
+      "ordinal": 8,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m0",
+      "project": "XP-2611-013",
+      "name": "Brief and assets locked",
+      "ordinal": 1,
+      "planned_days": 0,
+      "status": "blocked"
+    },
+    {
+      "id": "XP-2611-013-m1",
+      "project": "XP-2611-013",
+      "name": "Styleframes",
+      "ordinal": 2,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m2",
+      "project": "XP-2611-013",
+      "name": "3D modeling",
+      "ordinal": 3,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m3",
+      "project": "XP-2611-013",
+      "name": "Look-dev and materials",
+      "ordinal": 4,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m4",
+      "project": "XP-2611-013",
+      "name": "Animation",
+      "ordinal": 5,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m5",
+      "project": "XP-2611-013",
+      "name": "Lighting and rendering",
+      "ordinal": 6,
+      "planned_days": 2,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m6",
+      "project": "XP-2611-013",
+      "name": "Comp, edit and sound",
+      "ordinal": 7,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2611-013-m7",
+      "project": "XP-2611-013",
+      "name": "Final delivery",
+      "ordinal": 8,
+      "planned_days": 1,
+      "status": "not_started"
+    },
+    {
+      "id": "XP-2610-004-m0",
+      "project": "XP-2610-004",
+      "name": "Brief and assets locked",
+      "ordinal": 1,
+      "planned_days": 0,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m1",
+      "project": "XP-2610-004",
+      "name": "Styleframes",
+      "ordinal": 2,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m2",
+      "project": "XP-2610-004",
+      "name": "3D modeling",
+      "ordinal": 3,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m3",
+      "project": "XP-2610-004",
+      "name": "Look-dev and materials",
+      "ordinal": 4,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m4",
+      "project": "XP-2610-004",
+      "name": "Animation",
+      "ordinal": 5,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m5",
+      "project": "XP-2610-004",
+      "name": "Lighting and rendering",
+      "ordinal": 6,
+      "planned_days": 2,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m6",
+      "project": "XP-2610-004",
+      "name": "Comp, edit and sound",
+      "ordinal": 7,
+      "planned_days": 1,
+      "status": "done"
+    },
+    {
+      "id": "XP-2610-004-m7",
+      "project": "XP-2610-004",
+      "name": "Final delivery",
+      "ordinal": 8,
+      "planned_days": 1,
+      "status": "done"
+    }
+  ],
+  "wait_intervals": [
+    {
+      "project": "XP-2611-012",
+      "milestone": "XP-2611-012-m2",
+      "start": "2026-11-18T09:00:00+05:30",
+      "end": "2026-11-18T17:00:00+05:30",
+      "type": "critical_review_overrun"
+    },
+    {
+      "project": "XP-2611-006",
+      "milestone": "XP-2611-006-m3",
+      "start": "2026-11-18T09:00:00+05:30",
+      "end": "2026-11-19T17:00:00+05:30",
+      "type": "critical_input_wait"
+    }
+  ],
+  "change_requests": [
+    {
+      "id": "air-cutdown",
+      "project": "XP-2611-012",
+      "type": "out_of_scope",
+      "description": "Add a 6 s cutdown",
+      "status": "awaiting_price"
+    },
+    {
+      "id": "ac-extra",
+      "project": "XP-2611-006",
+      "type": "extra_round",
+      "description": "Request for fourth counted round",
+      "status": "awaiting_price"
+    }
+  ],
+  "creative_approvals": [
+    {
+      "deliverable": "XP-2610-004-hero",
+      "decided_by": "leela",
+      "date": "2026-10-27",
+      "decision": "approved"
+    }
+  ],
+  "review_cycle_examples": [
+    {
+      "project": "XP-2611-009",
+      "version": "XP-2611-009-m3-v2",
+      "shared_at": "2026-11-23T16:18:00+05:30",
+      "response_due_at": "2026-11-24T16:18:00+05:30",
+      "recipient_ids": [
+        "riya",
+        "dev",
+        "anika"
+      ],
+      "working_minutes_left_at_as_of": 360
+    }
+  ],
+  "internal_fix_examples": [
+    {
+      "version": "XP-2611-011-m2-v1",
+      "assignee": "kavya",
+      "body": "Left spacebar stabiliser is missing.",
+      "status": "open"
+    },
+    {
+      "version": "XP-2611-011-m2-v1",
+      "assignee": "kavya",
+      "body": "Volume knob bevel is sharper than the CAD.",
+      "status": "open"
+    },
+    {
+      "version": "XP-2611-011-m2-v1",
+      "assignee": "kavya",
+      "body": "USB-C port sits too low against the CAD.",
+      "status": "resolved"
+    }
+  ]
+}

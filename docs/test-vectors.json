@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-11-24",
+  "period_start": "2026-11-01",
+  "finance": {
+    "INR": {"booked_minor":116000000,"invoiced_minor":51000000,"cash_minor":26400000,"tds_minor":600000,"settled_minor":27000000,"outstanding_minor":63000000,"overdue_minor":39000000},
+    "USD": {"booked_minor":180000,"invoiced_minor":90000,"cash_minor":0,"tds_minor":0,"settled_minor":0,"outstanding_minor":90000,"overdue_minor":0}
+  },
+  "weekly_booking_minutes": {"rohan":2880,"kavya":1920,"ishaan":1440,"sara":1440,"aman":960},
+  "parallel_groups_days": {"groups":[[2,2],[1]],"elapsed_workdays":3},
+  "review_window": {"start":"2026-11-20T16:00","holidays":["2026-11-21"],"working_minutes":480,"expected_end":"2026-11-23T16:00"},
+  "delay_case": {"baseline":"2026-11-26","interval_unit":"eligible working minute offsets from a common origin","intervals":[["critical_wait",0,300],["critical_wait",240,380],["hold",360,480],["noncritical",480,720],["studio",720,1200]],"net_minutes":480,"adjusted_due":"2026-11-27"},
+  "release_cases": [
+    {"name":"no signed schedule","obligations":[],"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"paid advance, final unbilled","obligations":["settled","unbilled"],"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"approved addition unbilled","obligations":["settled","settled","unbilled"],"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"voided balance invoice","obligations":["settled","unbilled"],"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"advance override only","obligations":["unbilled"],"advance_override":true,"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"scoped early release","obligations":["unbilled"],"release_override_for_requested":true,"creative":true,"member":true,"gate":true,"allow":true},
+    {"name":"different deliverable override","obligations":["unbilled"],"release_override_for_requested":false,"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"paid up","obligations":["settled","settled"],"creative":true,"member":true,"gate":true,"allow":true},
+    {"name":"contracted post-release credit","obligations":["settled","post_release_unpaid"],"creative":true,"member":true,"gate":true,"allow":true},
+    {"name":"reversed receipt","obligations":["settled","open"],"creative":true,"member":true,"gate":true,"allow":false},
+    {"name":"missing membership","obligations":["settled"],"creative":true,"member":false,"gate":false,"allow":false},
+    {"name":"creative pending","obligations":["open"],"release_override_for_requested":true,"creative":false,"member":true,"gate":true,"allow":false},
+    {"name":"unlocked terms","obligations":["open"],"creative":true,"member":true,"gate":false,"allow":true}
+  ],
+  "usd_writeoff_case":{"invoice_minor":90000,"cash_minor":88500,"tds_minor":0,"approved_writeoff_minor":1500,"reversal_minor":1000,"before_reversal_due_minor":0,"after_reversal_due_minor":1000},
+  "free_reopen_case":{"included":3,"used_before":3,"reopen_count":1,"new_count":0,"allow_submission":true,"used_after":3}
+}

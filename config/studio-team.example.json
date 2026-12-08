@@ -1,0 +1,43 @@
+{
+  "studio": {
+    "id": "xperienz",
+    "name": "Xperienz",
+    "timezone": "Asia/Kolkata",
+    "working_days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+    "holidays": [],
+    "calendar_version": "cal-1",
+    "hours_local": ["09:00", "17:00"],
+    "working_minutes_per_day": 480
+  },
+  "team": [
+    {
+      "key": "founder",
+      "name": "Founder / Admin Name",
+      "email": "admin@xperie.nz",
+      "roles": ["admin"],
+      "sign_in": "google"
+    },
+    {
+      "key": "design_head",
+      "name": "Design Head Name",
+      "email": "designhead@xperie.nz",
+      "roles": ["design_head"],
+      "sign_in": "google"
+    },
+    {
+      "key": "sales_lead",
+      "name": "Sales Lead Name",
+      "email": "sales@xperie.nz",
+      "roles": ["sales"],
+      "sign_in": "google"
+    },
+    {
+      "key": "artist_1",
+      "name": "Lead CGI Artist",
+      "email": "artist@xperie.nz",
+      "roles": ["artist"],
+      "sign_in": "google",
+      "is_freelance": false
+    }
+  ]
+}
